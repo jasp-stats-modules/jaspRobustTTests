@@ -59,8 +59,13 @@ BayesianModelAveragedTTest(
   truncationStandardDeviationBothSamples = 3,
   truncationStandardDeviationGrouping = "perSample",
   truncationStandardDeviationSample1 = 3,
-  truncationStandardDeviationSample2 = 3
+  truncationStandardDeviationSample2 = 3,
+  ...
 )
+}
+\arguments{
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 Bayesian Model-Averaged T-Test
