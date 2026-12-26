@@ -1,0 +1,405 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Qt-Contexts: true\n"
+"Language: et\n"
+"Last-Translator: Rauno Salupere <rauno.salupere@gmail.com>\n"
+"Language-Team: Estonian <https://hosted.weblate.org/projects/jasp/"
+"jasprobustttests-qml/et/>\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"PO-Revision-Date: 2026-12-23 19:51+0000\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
+
+msgctxt "Description|"
+msgid "Robust T-Tests"
+msgstr "Robustsed t-testid"
+
+msgctxt "Description|"
+msgid "Robustly evaluate the difference between two means"
+msgstr "Hinda robustselt kahe keskmise erinevust"
+
+msgctxt "Description|"
+msgid "Model-Averaged T-Test"
+msgstr "Mudelite üle keskmistatud t-test"
+
+msgctxt "Description|"
+msgid "Bayesian Model-Averaged T-Test"
+msgstr "Bayesi mudelite üle keskmistatud t-test"
+
+msgctxt "Description|"
+msgid "Robust Model-Averaged T-Test"
+msgstr "Robustne mudelite üle keskmistatud t-test"
+
+msgctxt "Description|"
+msgid "Robust Bayesian Model-Averaged T-Test"
+msgstr "Robustne Bayesi mudelite üle keskmistatud t-test"
+
+msgctxt "Description|"
+msgid "Truncated Model-Averaged T-Test"
+msgstr "Kärbitud mudelite üle keskmistatud t-test"
+
+msgctxt "Description|"
+msgid "Truncated Bayesian Model-Averaged T-Test"
+msgstr "Kärbitud Bayesi mudelite üle keskmistatud t-test"
+
+msgctxt "BayesianModelAveragedTTest|"
+msgid "Models"
+msgstr "Mudelid"
+
+msgctxt "BayesianModelAveragedTTest|"
+msgid "Set null priors"
+msgstr "Määra nullhüpoteesi eeljaotused"
+
+msgctxt "ModelAveragedTTestAdvanced|"
+msgid "Advanced"
+msgstr "Täpsemalt"
+
+msgctxt "ModelAveragedTTestAdvanced|"
+msgid "MCMC"
+msgstr "MCMC"
+
+msgctxt "ModelAveragedTTestAdvanced|"
+msgid "Adaptation"
+msgstr "Kohandumine"
+
+msgctxt "ModelAveragedTTestAdvanced|"
+msgid "Samples"
+msgstr "Valimid"
+
+msgctxt "ModelAveragedTTestAdvanced|"
+msgid "Chains"
+msgstr "Ahelad"
+
+msgctxt "ModelAveragedTTestAdvanced|"
+msgid "Thin"
+msgstr "Hõrendamine"
+
+msgctxt "ModelAveragedTTestInference|"
+msgid "Inference"
+msgstr "Järeldamine"
+
+msgctxt "ModelAveragedTTestInference|"
+msgid "Conditional parameter estimates"
+msgstr "Parameetrite tinglikud hinnangud"
+
+msgctxt "ModelAveragedTTestInference|"
+msgid "Models overview"
+msgstr "Mudelite ülevaade"
+
+msgctxt "ModelAveragedTTestInference|"
+msgid "BF Comparison"
+msgstr "BF-i võrdlus"
+
+msgctxt "ModelAveragedTTestInference|"
+msgid "Inclusion"
+msgstr "Kaasamine"
+
+msgctxt "ModelAveragedTTestInference|"
+msgid "vs. best"
+msgstr "vs parim"
+
+msgctxt "ModelAveragedTTestInference|"
+msgid "vs. previous"
+msgstr "vs eelmine"
+
+msgctxt "ModelAveragedTTestInference|"
+msgid "Order"
+msgstr "Järjestus"
+
+msgctxt "ModelAveragedTTestInference|"
+msgid "Model number"
+msgstr "Mudeli number"
+
+msgctxt "ModelAveragedTTestInference|"
+msgid "Marginal likelihood"
+msgstr "Marginaalne tõepära"
+
+msgctxt "ModelAveragedTTestInference|"
+msgid "Posterior probability"
+msgstr "Järeltõenäosus"
+
+msgctxt "ModelAveragedTTestInference|"
+msgid "Individual models"
+msgstr "Üksikud mudelid"
+
+msgctxt "ModelAveragedTTestInference|"
+msgid "Single model"
+msgstr "Üks mudel"
+
+msgctxt "ModelAveragedTTestInference|"
+msgid "CI width"
+msgstr "CI laius"
+
+msgctxt "ModelAveragedTTestInference|"
+msgid "Shorten prior names"
+msgstr "Lühenda eeljaotuste nimesid"
+
+msgctxt "ModelAveragedTTestInference|"
+msgid "Precision allocation as standard deviation ratio"
+msgstr "Täpsuse jaotamine standardhälvete suhtena"
+
+msgctxt "ModelAveragedTTestInput|"
+msgid "Dependent Variable"
+msgstr "Sõltuv tunnus"
+
+msgctxt "ModelAveragedTTestInput|"
+msgid "Grouping Variable"
+msgstr "Rühmitav tunnus"
+
+msgctxt "ModelAveragedTTestInput|"
+msgid "Prior distribution plots"
+msgstr "Eeljaotuste graafikud"
+
+msgctxt "ModelAveragedTTestInput|"
+msgid "Truncation"
+msgstr "Kärpimine"
+
+msgctxt "ModelAveragedTTestInput|"
+msgid "Standard deviation (z-score)"
+msgstr "Standardhälve (z-skoor)"
+
+msgctxt "ModelAveragedTTestInput|"
+msgid "Per sample"
+msgstr "Valimi kohta"
+
+msgctxt "ModelAveragedTTestInput|"
+msgid "Sample 1"
+msgstr "Valim 1"
+
+msgctxt "ModelAveragedTTestInput|"
+msgid "Sample 2"
+msgstr "Valim 2"
+
+msgctxt "ModelAveragedTTestInput|"
+msgid "Across samples"
+msgstr "Valimite üle"
+
+msgctxt "ModelAveragedTTestInput|"
+msgid "Both samples"
+msgstr "Mõlemad valimid"
+
+msgctxt "ModelAveragedTTestInput|"
+msgid "Bounds"
+msgstr "Piirid"
+
+msgctxt "ModelAveragedTTestInput|"
+msgid "Lower"
+msgstr "Alumine"
+
+msgctxt "ModelAveragedTTestInput|"
+msgid "Upper"
+msgstr "Ülemine"
+
+msgctxt "ModelAveragedTTestInput|"
+msgid "Both Samples"
+msgstr "Mõlemad valimid"
+
+msgctxt "ModelAveragedTTestMcmcDiagnostics|"
+msgid "MCMC Diagnostics"
+msgstr "MCMC diagnostika"
+
+msgctxt "ModelAveragedTTestMcmcDiagnostics|"
+msgid "Overview table"
+msgstr "Ülevaatetabel"
+
+msgctxt "ModelAveragedTTestMcmcDiagnostics|"
+msgid "Plot"
+msgstr "Graafik"
+
+msgctxt "ModelAveragedTTestMcmcDiagnostics|"
+msgid "Effect"
+msgstr "Efekt"
+
+msgctxt "ModelAveragedTTestMcmcDiagnostics|"
+msgid "Unequal variances"
+msgstr "Erinevad dispersioonid"
+
+msgctxt "ModelAveragedTTestMcmcDiagnostics|"
+msgid "Degrees of freedom"
+msgstr "Vabadusastmed"
+
+msgctxt "ModelAveragedTTestMcmcDiagnostics|"
+msgid "Type"
+msgstr "Tüüp"
+
+msgctxt "ModelAveragedTTestMcmcDiagnostics|"
+msgid "Trace"
+msgstr "Jälg"
+
+msgctxt "ModelAveragedTTestMcmcDiagnostics|"
+msgid "Autocorrelation"
+msgstr "Autokorrelatsioon"
+
+msgctxt "ModelAveragedTTestMcmcDiagnostics|"
+msgid "Posterior samples density"
+msgstr "Järeljaotuse väljavõtete tihedus"
+
+msgctxt "ModelAveragedTTestMcmcDiagnostics|"
+msgid "Single model"
+msgstr "Üks mudel"
+
+msgctxt "ModelAveragedTTestPlots|"
+msgid "Plots"
+msgstr "Graafikud"
+
+msgctxt "ModelAveragedTTestPlots|"
+msgid "Pooled estimates"
+msgstr "Koondatud hinnangud"
+
+msgctxt "ModelAveragedTTestPlots|"
+msgid "Effect"
+msgstr "Efekt"
+
+msgctxt "ModelAveragedTTestPlots|"
+msgid "Unequal variances (precision allocation)"
+msgstr "Erinevad dispersioonid (täpsuse jaotamine)"
+
+msgctxt "ModelAveragedTTestPlots|"
+msgid "Outliers (degrees of freedom)"
+msgstr "Erindid (vabadusastmed)"
+
+msgctxt "ModelAveragedTTestPlots|"
+msgid "Type"
+msgstr "Tüüp"
+
+msgctxt "ModelAveragedTTestPlots|"
+msgid "Model averaged"
+msgstr "Mudelite üle keskmistatud"
+
+msgctxt "ModelAveragedTTestPlots|"
+msgid "Conditional"
+msgstr "Tinglik"
+
+msgctxt "ModelAveragedTTestPlots|"
+msgid "Prior distribution"
+msgstr "Eeljaotus"
+
+msgctxt "ModelAveragedTTestPriors|"
+msgid "Effect"
+msgstr "Efekt"
+
+msgctxt "ModelAveragedTTestPriors|"
+msgid "Effect (null)"
+msgstr "Efekt (null)"
+
+msgctxt "ModelAveragedTTestPriors|"
+msgid "Unequal variances (precision allocation)"
+msgstr "Erinevad dispersioonid (täpsuse jaotamine)"
+
+msgctxt "ModelAveragedTTestPriors|"
+msgid "Unequal variances (null)"
+msgstr "Erinevad dispersioonid (null)"
+
+msgctxt "ModelAveragedTTestPriors|"
+msgid "Outliers (degrees of freedom + 2)"
+msgstr "Erindid (vabadusastmed + 2)"
+
+msgctxt "ModelAveragedTTestPriors|"
+msgid "Outliers (null)"
+msgstr "Erindid (null)"
+
+msgctxt "ModelAveragedTTestPriors|"
+msgid "Common mean"
+msgstr "Ühine keskmine"
+
+msgctxt "ModelAveragedTTestPriors|"
+msgid "Common variance"
+msgstr "Ühine dispersioon"
+
+msgctxt "ModelAveragedTTestPriors|"
+msgid "Distribution"
+msgstr "Jaotus"
+
+msgctxt "ModelAveragedTTestPriors|"
+msgid "Parameters"
+msgstr "Parameetrid"
+
+msgctxt "ModelAveragedTTestPriors|"
+msgid "Truncation"
+msgstr "Kärpimine"
+
+msgctxt "ModelAveragedTTestPriors|"
+msgid "Prior weights"
+msgstr "Eelkaalud"
+
+msgctxt "ModelAveragedTTestPriors|"
+msgid "Normal(μ,σ)"
+msgstr "Normal(μ,σ)"
+
+msgctxt "ModelAveragedTTestPriors|"
+msgid "Student-t(μ,σ,v)"
+msgstr "Student-t(μ,σ,v)"
+
+msgctxt "ModelAveragedTTestPriors|"
+msgid "Cauchy(x₀,θ)"
+msgstr "Cauchy(x₀,θ)"
+
+msgctxt "ModelAveragedTTestPriors|"
+msgid "Gamma(α,β)"
+msgstr "Gamma(α,β)"
+
+msgctxt "ModelAveragedTTestPriors|"
+msgid "Gamma(k,θ)"
+msgstr "Gamma(k,θ)"
+
+msgctxt "ModelAveragedTTestPriors|"
+msgid "Inverse-Gamma(α,β)"
+msgstr "Inverse-Gamma(α,β)"
+
+msgctxt "ModelAveragedTTestPriors|"
+msgid "Log-Normal(μ,σ)"
+msgstr "Log-Normal(μ,σ)"
+
+msgctxt "ModelAveragedTTestPriors|"
+msgid "Beta(α,β)"
+msgstr "Beta(α,β)"
+
+msgctxt "ModelAveragedTTestPriors|"
+msgid "Uniform(a,b)"
+msgstr "Uniform(a,b)"
+
+msgctxt "ModelAveragedTTestPriors|"
+msgid "Exponential(λ)"
+msgstr "Exponential(λ)"
+
+msgctxt "ModelAveragedTTestPriors|"
+msgid "Spike(x₀)"
+msgstr "Spike(x₀)"
+
+msgctxt "ModelAveragedTTestPriors|"
+msgid "None"
+msgstr "Puudub"
+
+msgctxt "ModelAveragedTTestPriors|"
+msgid "lower"
+msgstr "alumine"
+
+msgctxt "ModelAveragedTTestPriors|"
+msgid "upper"
+msgstr "ülemine"
+
+msgctxt "ModelAveragedTTestPriors|"
+msgid "Weight"
+msgstr "Kaal"
+
+msgctxt "RobustBayesianModelAveragedTTest|"
+msgid "Models"
+msgstr "Mudelid"
+
+msgctxt "RobustBayesianModelAveragedTTest|"
+msgid "Set null priors"
+msgstr "Määra nullhüpoteesi eeljaotused"
+
+msgctxt "TruncatedBayesianModelAveragedTTest|"
+msgid "Models"
+msgstr "Mudelid"
+
+msgctxt "TruncatedBayesianModelAveragedTTest|"
+msgid "Set null priors"
+msgstr "Määra nullhüpoteesi eeljaotused"
+
+msgctxt "TruncatedBayesianModelAveragedTTest|"
+msgid "Set common priors"
+msgstr "Määra ühised eeljaotused"
